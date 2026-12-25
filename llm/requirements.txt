@@ -1,0 +1,17 @@
+# Core runtime dependencies for MTK LLM experiments.
+# Install PyTorch with the CUDA build appropriate for your system when needed.
+
+accelerate>=0.26
+fschat>=0.2.36
+matplotlib>=3.7
+nltk>=3.8
+numpy>=1.24
+openai>=1.0
+openpyxl>=3.1
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.10
+sentencepiece>=0.1.99
+torch>=2.0
+tqdm>=4.65
+transformers>=4.40
